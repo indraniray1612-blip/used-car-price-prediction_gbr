@@ -1,6 +1,4 @@
 # Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[codz]
 *$py.class
 
 # C extensions
@@ -76,8 +74,6 @@ docs/_build/
 .pybuilder/
 target/
 
-# Jupyter Notebook
-.ipynb_checkpoints
 
 # IPython
 profile_default/
@@ -150,11 +146,9 @@ activemq-data/
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
 env/
-venv/
 ENV/
 env.bak/
 venv.bak/
